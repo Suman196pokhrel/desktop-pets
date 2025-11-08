@@ -1,0 +1,70 @@
+# Desktop Pets Configuration
+
+# Which monitors to show pets on
+# Use monitor indices: [0] for first monitor, [1] for second, [0, 1] for both
+active_monitors: [0, 1]
+
+# Number of pets per monitor
+pets_per_monitor: 3
+
+# Overlay window settings
+overlay:
+  height: 50  # Height of the overlay area in pixels
+  margin_top: 0  # Distance from top of screen (0 = right at top)
+  pet_y_offset: 5  # Y position of pets within overlay
+
+# Pet behavior settings
+behavior:
+  # Animation speed (higher = slower)
+  frames_per_animation: 8
+  
+  # Movement speed range
+  speed_min: 1.0
+  speed_max: 2.5
+  
+  # Behavior probabilities (adjust to change pet personality)
+  idle_duration: [60, 180]  # frames: [min, max]
+  walk_duration: [120, 300]
+  
+  # Rare event chances (0.001 = 0.1% per frame at 60fps)
+  death_chance: 0.0001
+  hurt_chance: 0.001
+  
+  # Respawn time for dead pets (milliseconds)
+  respawn_interval: 5000
+
+# Sprite settings
+sprites:
+  default_character: "owlet"
+  sprite_dir: "sprites"
+  
+  # Define available characters and their animations
+  characters:
+    owlet:
+      sprite_width: 32
+      sprite_height: 32
+      animations:
+        idle: "Owlet_Monster_Idle_4.png"
+        walk: "Owlet_Monster_Walk_6.png"
+        run: "Owlet_Monster_Run_6.png"
+        jump: "Owlet_Monster_Jump_8.png"
+        attack1: "Owlet_Monster_Attack1_4.png"
+        attack2: "Owlet_Monster_Attack2_6.png"
+        hurt: "Owlet_Monster_Hurt_4.png"
+        death: "Owlet_Monster_Death_8.png"
+      effects:
+        dust: "Walk_Run_Push_Dust_6.png"
+
+# Mouse interaction settings
+interaction:
+  hover_reaction_chance: 0.3  # 30% chance to react on hover
+  click_actions:
+    run: 50  # Probability weights
+    attack1: 20
+    attack2: 20
+    hurt: 10
+
+# Performance settings
+performance:
+  animation_fps: 60  # Main animation loop FPS
+  input_update_fps: 10  # How often to update click regions
