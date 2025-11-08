@@ -1,12 +1,12 @@
 """Behavior system for pets"""
 
-from .base import Behavior
-from .idle import IdleBehavior
-from .walk import WalkBehavior
-from .run import RunBehavior
-from .jump import JumpBehavior
-from .attack import Attack1Behavior, Attack2Behavior
-from .death import DeathBehavior, HurtBehavior
+from behaviours.base import Behavior
+from behaviours.idle import IdleBehavior
+from behaviours.walk import WalkBehavior
+from behaviours.run import RunBehavior
+from behaviours.jump import JumpBehavior
+from behaviours.attack import Attack1Behavior, Attack2Behavior
+from behaviours.death import DeathBehavior, HurtBehavior
 
 # Registry of all available behaviors
 BEHAVIOR_REGISTRY = {

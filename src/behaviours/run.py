@@ -1,7 +1,7 @@
 """Run behavior - pet runs fast with dust effects"""
 
 import random
-from .base import Behavior
+from behaviours.base import Behavior
 
 
 class RunBehavior(Behavior):

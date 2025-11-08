@@ -1,7 +1,7 @@
 """Idle behavior - pet stands still and breathes"""
 
 import random
-from .base import Behavior
+from behaviours.base import Behavior
 
 
 class IdleBehavior(Behavior):

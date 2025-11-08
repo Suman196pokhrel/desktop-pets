@@ -1,6 +1,6 @@
 """Death and hurt behaviors"""
 
-from .base import Behavior
+from behaviours.base import Behavior
 
 
 class HurtBehavior(Behavior):

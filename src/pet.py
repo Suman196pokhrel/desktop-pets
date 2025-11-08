@@ -2,8 +2,8 @@
 
 import random
 from gi.repository import Gdk
-from .behaviors import BEHAVIOR_REGISTRY
-from .effects import DustEffect
+from behaviours import BEHAVIOR_REGISTRY
+from effects import DustEffect
 
 
 class Pet:

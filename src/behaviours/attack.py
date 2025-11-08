@@ -1,6 +1,6 @@
 """Attack behaviors - pet attacks"""
 
-from .base import Behavior
+from behaviours.base import Behavior
 
 
 class Attack1Behavior(Behavior):

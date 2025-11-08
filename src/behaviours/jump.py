@@ -1,6 +1,6 @@
 """Jump behavior - pet jumps in place"""
 
-from .base import Behavior
+from behaviours.base import Behavior
 
 
 class JumpBehavior(Behavior):

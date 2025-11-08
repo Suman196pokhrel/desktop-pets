@@ -2,15 +2,15 @@
 
 # Which monitors to show pets on
 # Use monitor indices: [0] for first monitor, [1] for second, [0, 1] for both
-active_monitors: [0, 1]
+active_monitors: [1]
 
 # Number of pets per monitor
-pets_per_monitor: 3
+pets_per_monitor: 1
 
 # Overlay window settings
 overlay:
   height: 50  # Height of the overlay area in pixels
-  margin_top: 0  # Distance from top of screen (0 = right at top)
+  margin_top: -5  # Distance from top of screen (0 = right at top)
   pet_y_offset: 5  # Y position of pets within overlay
 
 # Pet behavior settings

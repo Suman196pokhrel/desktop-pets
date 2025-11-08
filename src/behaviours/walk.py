@@ -1,7 +1,7 @@
 """Walk behavior - pet walks slowly"""
 
 import random
-from .base import Behavior
+from behaviours.base import Behavior
 
 
 class WalkBehavior(Behavior):

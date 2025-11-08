@@ -18,8 +18,8 @@ from gi.repository import Gtk, Gdk
 # Add src directory to path
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), 'src'))
 
-from sprite_loader import SpriteLoader
-from overlay import PetOverlay
+from src.sprite_loader import SpriteLoader
+from src.overlay import PetOverlay
 
 
 def load_config(config_path='config.yaml'):
