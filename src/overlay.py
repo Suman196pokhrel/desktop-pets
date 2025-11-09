@@ -35,10 +35,12 @@ class PetOverlay(Gtk.Window):
         self.config = config
         self.animations = animations
         self.effects = effects
+
         
         # Initialize layer shell
         GtkLayerShell.init_for_window(self)
         
+
         # Configure layer shell
         GtkLayerShell.set_layer(self, GtkLayerShell.Layer.OVERLAY)
         
@@ -46,6 +48,8 @@ class PetOverlay(Gtk.Window):
         display = Gdk.Display.get_default()
         monitor = display.get_monitor(monitor_index)
         GtkLayerShell.set_monitor(self, monitor)
+
+
         
         geometry = monitor.get_geometry()
         print(f"  Monitor {monitor_index}: {monitor.get_model()}")
