@@ -17,9 +17,6 @@ Animated desktop companions for Linux! Watch cute pixel art characters walk, run
 - 🎨 **Wayland native** - Uses GTK Layer Shell for proper overlay
 - ⚡ **Lightweight** - Minimal resource usage
 
-## 📸 Screenshots
-
-*(Add your screenshots here!)*
 
 ## 🚀 Quick Start
 
